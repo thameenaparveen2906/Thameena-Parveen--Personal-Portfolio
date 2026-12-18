@@ -30,8 +30,10 @@ const Experience = () => {
             company: 'Apex Aora Innovations LLC FZ',
             duration: 'July 2026 - Present',
             descriptions: [
+                'Built an AI-powered CRM system that automates lead generation end to end, from prospect capture and enrichment to AI-based lead scoring and routing of qualified leads into a managed sales pipeline.',
+                'Automated outreach with LLM-generated, personalised emails, scheduled follow-up sequences and reply tracking, cutting manual effort for sales and client-facing teams.',
                 'Designed and developed a multi-agent AI accounting platform using Python and LLMs to automate accounting workflows and intelligent task execution.',
-                'Engineered LLM-powered email automation solutions and RAG pipelines to streamline communication and generate context-aware responses from client-specific documents.',
+                'Engineered RAG pipelines that generate context-aware responses grounded in client-specific documents, improving the relevance and accuracy of AI outputs.',
                 'Analysed client requirements and business processes to identify automation opportunities and architect tailored AI-driven solutions.',
                 'Led client consultations and collaborated with technical teams to translate business requirements into technical specifications, solution demonstrations, and proposals.'
             ]
