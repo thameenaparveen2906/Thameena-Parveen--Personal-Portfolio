@@ -26,7 +26,7 @@ const ExperienceItem = ({ role, company, duration, descriptions }) => (
 const Experience = () => {
     const experiences = [
         {
-            role: 'AI Solutions Consultant',
+            role: 'AI Solutions Engineer',
             company: 'Apex Aora Innovations LLC FZ',
             duration: 'July 2026 - Present',
             descriptions: [
